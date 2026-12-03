@@ -43,3 +43,9 @@ Please follow the license and usage conditions stated on the corresponding Robof
 ## Data availability
 
 The datasets are hosted externally because of their size. Use the links in the **Dataset access** section to view and download the latest available versions.
+
+## Data Source and Acknowledgement
+
+The original CCTV recordings used to develop DhakaTrax were obtained from the Dhaka Traffic Signal Project team. Their support in providing access to the CCTV recordings is gratefully acknowledged.
+
+The annotated vehicle-image dataset and timestamped vehicle-trajectory dataset were subsequently developed through annotation, computer vision-based processing, and spatial and temporal reconstruction.
